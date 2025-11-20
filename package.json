@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Babel plugin for SLT - canonicalization and SLT AST -> JS transforms",
   "main": "lib/index.js",
-  "types": "lib/index.d.ts",
   "scripts": {
     "test": "node test/run-tests.js"
   },
